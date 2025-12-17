@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Animation</title>
+
+  <style>
+    /* Animation Keyframes */
+    @keyframes moveBox {
+      0%   { transform: translateX(0);     background-color: tomato; }
+      50%  { transform: translateX(200px); background-color: skyblue; }
+      100% { transform: translateX(0);     background-color: tomato; }
+    }
+
+    /* Applying Animation */
+    .box {
+      width: 80px;
+      height: 80px;
+      background: tomato;
+      border-radius: 10px;
+
+      /* Animation shorthand */
+      animation: moveBox 3s ease-in-out infinite;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      background: #f2f2f2;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="box"></div>
+
+</body>
+</html>

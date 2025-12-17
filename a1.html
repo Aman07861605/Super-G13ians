@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Animation Example</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+    background-color: #f2f2f2;
+  }
+
+  .circle {
+    width: 100px;
+    height: 100px;
+    background-color: royalblue;
+    border-radius: 50%;
+    margin: 0 auto;
+    
+    /* Applying the animation */
+    animation-name: moveAndChange;   /* Name of the keyframes */
+    animation-duration: 5s;          /* Duration of one cycle */
+    animation-timing-function: ease-in-out; /* Speed curve */
+    animation-delay: 1ms;             /* Delay before start */
+    animation-iteration-count:infinite; /* Repeat forever */
+    animation-direction: alternate;  /* Reverse on every cycle */
+  }
+
+  /* Defining keyframes */
+  @keyframes moveAndChange {
+    0% {
+      transform: translateY(0);
+      background-color: royalblue;
+    }
+    50% {
+      transform: translateY(-150px);
+      background-color: tomato;
+    }
+    100% {
+      transform: translateY(0);
+      background-color: gold;
+    }
+  }
+</style>
+</head>
+<body>
+  <h2>CSS Animation Example</h2>
+  <p>Have a nice Day</p>
+
+  <div class="circle"></div>
+</body>
+</html>

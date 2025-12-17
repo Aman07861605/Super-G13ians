@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Box Animation</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: royalblue;
+      position: relative;
+      animation: moveBox 4s infinite alternate ease-in-out;
+      border-radius: 10px;
+    }
+
+    @keyframes moveBox {
+      0% {
+        transform: translateX(0);
+        background-color: royalblue;
+      }
+      25% {
+        transform: translateX(150px) rotate(45deg);
+        background-color: tomato;
+      }
+      50% {
+        transform: translateX(150px) translateY(150px) rotate(90deg);
+        background-color: limegreen;
+      }
+      75% {
+        transform: translateX(0) translateY(150px) rotate(135deg);
+        background-color: gold;
+      }
+      100% {
+        transform: translateX(0) translateY(0) rotate(180deg);
+        background-color: royalblue;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="box"></div>
+</body>
+</html>

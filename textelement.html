@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Marksheet Example</title>
+  <style>
+    table {
+      width: 70%;
+      border-collapse: collapse;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 10px;
+      text-align: center;
+    }
+    thead {
+      background-color: #0077b6; 
+      color: white;
+    }
+    tfoot {
+      background-color: #90e0ef;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Student Marksheet</h2>
+
+  <table>
+    <!-- Table Head -->
+    <thead>
+      <tr>
+        <th>Subject</th>
+        <th>Max Marks</th>
+        <th>Marks Obtained</th>
+      </tr>
+    </thead>
+
+    <!-- Table Body -->
+    <tbody>
+      <tr>
+        <td>Mathematics</td>
+        <td>100</td>
+        <td>88</td>
+      </tr>
+      <tr>
+        <td>Science</td>
+        <td>100</td>
+        <td>76</td>
+      </tr>
+      <tr>
+        <td>English</td>
+        <td>100</td>
+        <td>92</td>
+      </tr>
+      <tr>
+        <td>Computer Science</td>
+        <td>100</td>
+        <td>85</td>
+      </tr>
+      <tr>
+        <td>History</td>
+        <td>100</td>
+        <td>69</td>
+      </tr>
+    </tbody>
+
+    <!-- Table Footer -->
+    <tfoot>
+      <tr>
+        <td>Total</td>
+        <td>500</td>
+        <td>410</td>
+      </tr>
+      <tr>
+        <td colspan="2">Percentage</td>
+        <td>82%</td>
+      </tr>
+    </tfoot>
+  </table>
+</body>
+</html>
+
